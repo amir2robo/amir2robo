@@ -72,6 +72,23 @@ I'm a developer who enjoys turning curiosity into working software. My main focu
 
 ---
 
+### 📫 Connect With Me
+
+<p align="center">
+  <a href="https://t.me/amir2robo">
+    <img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="mailto:amir2robo@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Feel free to reach out for collaboration, questions, or just to say hi!</i>
+</p>
+
+---
+
 ### 📊 GitHub Stats
 
 <div align="center">
