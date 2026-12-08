@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./banner.jpeg" alt="Amir H Ranjbar Banner" width="100%" />
+
 # Hi, I'm Amir H Ranjbar (`@amir2robo`) 👋
 **JavaScript • Python • Rust • *Whatever Else the Problem Demands***
 
